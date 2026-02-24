@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — Fashion Hub | Gen Z Streetwear</title>
+    <meta name="description"
+        content="Browse trending Gen Z streetwear, hoodies, tops, bottoms, and accessories at Fashion Hub. Affordable style for every vibe." />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div class="loader-wrapper">
+        <div class="loader">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Floating Background Shapes -->
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- ========== Navbar ========== -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">FASHION HUB</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="about.html">About</a>
+            <a href="shop.html" class="nav-cart">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+
+        <div class="nav-toggle">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- ========== Shop Hero ========== -->
+    <section class="about-hero">
+        <div class="hero-content">
+            <h1 class="hero-title"><span class="gradient-text">The Shop</span></h1>
+            <p class="hero-subtitle">Explore every drop — filter by vibe, find your fit.</p>
+        </div>
+    </section>
+
+    <!-- ========== Filter & Products ========== -->
+    <section class="section" style="padding-top: 20px;">
+        <div class="container">
+
+            <!-- Category Filter -->
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="hoodies">Hoodies</button>
+                <button class="filter-btn" data-category="tops">Tops</button>
+                <button class="filter-btn" data-category="bottoms">Bottoms</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+                <button class="filter-btn" data-category="outerwear">Outerwear</button>
+            </div>
+
+            <!-- Product Grid (12 products) -->
+            <div class="shop-grid">
+
+                <!-- Product 1 -->
+                <div class="product-card reveal" data-category="hoodies">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop"
+                            alt="Oversized Pastel Hoodie" />
+                        <span class="card-badge">New</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Oversized Pastel Hoodie</h3>
+                        <div class="price">$59.99 <span class="old-price">$79.99</span></div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" data-category="bottoms">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop"
+                            alt="Wide-Leg Cargo Pants" />
+                        <span class="card-badge">Trending</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Wide-Leg Cargo Pants</h3>
+                        <div class="price">$49.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" data-category="tops">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&h=800&fit=crop"
+                            alt="Cropped Graphic Tee" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Cropped Graphic Tee</h3>
+                        <div class="price">$29.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=600&h=800&fit=crop"
+                            alt="Chunky Chain Necklace" />
+                        <span class="card-badge">Hot</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Chunky Chain Necklace</h3>
+                        <div class="price">$24.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card reveal" data-category="outerwear">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=800&fit=crop"
+                            alt="Puffer Jacket" />
+                        <span class="card-badge">Bestseller</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Cropped Puffer Jacket</h3>
+                        <div class="price">$89.99 <span class="old-price">$119.99</span></div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card reveal" data-category="tops">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=800&fit=crop"
+                            alt="Tie-Dye Tee" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Tie-Dye Oversized Tee</h3>
+                        <div class="price">$34.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card reveal" data-category="bottoms">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=800&fit=crop"
+                            alt="Distressed Jeans" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Vintage Distressed Jeans</h3>
+                        <div class="price">$54.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?w=600&h=800&fit=crop"
+                            alt="Bucket Hat" />
+                        <span class="card-badge">New</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Streetwear Bucket Hat</h3>
+                        <div class="price">$19.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card reveal" data-category="hoodies">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&h=800&fit=crop"
+                            alt="Zip-Up Hoodie" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Minimal Zip-Up Hoodie</h3>
+                        <div class="price">$64.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card reveal" data-category="outerwear">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&h=800&fit=crop"
+                            alt="Denim Jacket" />
+                        <span class="card-badge">Classic</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Oversized Denim Jacket</h3>
+                        <div class="price">$74.99 <span class="old-price">$99.99</span></div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="product-card reveal" data-category="tops">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&h=800&fit=crop"
+                            alt="Striped Long Sleeve" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Striped Long-Sleeve Tee</h3>
+                        <div class="price">$32.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Product 12 -->
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1622434641406-a158123450f9?w=600&h=800&fit=crop"
+                            alt="Minimal Watch" />
+                        <span class="card-badge">Limited</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Minimal Aesthetic Watch</h3>
+                        <div class="price">$44.99</div>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="nav-logo">FASHION HUB</span>
+                    <p>Redefining Gen Z style with streetwear that speaks to your soul. Bold, minimal, unapologetically
+                        you.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About Us</a>
+                    <a href="about.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="shop.html">Hoodies</a>
+                    <a href="shop.html">Tops</a>
+                    <a href="shop.html">Bottoms</a>
+                    <a href="shop.html">Accessories</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <a href="mailto:hello@fashionhub.com">hello@fashionhub.com</a>
+                    <a href="tel:+1234567890">+1 (234) 567-890</a>
+                    <a href="#">New York, NY</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Fashion Hub. All rights reserved. Made with 💜 for Gen Z.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
